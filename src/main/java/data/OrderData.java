@@ -32,7 +32,7 @@ public class OrderData {
         //Берем первые 3 случайных ингредиента и вытаскиваем их ID
         List<String> randomIds = new ArrayList<>();
         for (int i = 0; i < 3; i++) {
-            randomIds.add(allIngredients.get(i).get_id());
+            randomIds.add(allIngredients.get(i).getId());
         }
         //Возвращаем готовую модель для отправки в запрос
         return new OrderModel(randomIds);
